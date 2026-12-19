@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251e">
+  <meta name="description" content="Find your next home with Estate Flow. Explore properties and speak with our voice assistant.">
+  <title>Estate Flow | Find a place to call home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Estate Flow home"><span class="brand-mark">E</span><span>estate<span class="brand-light">flow</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#homes">Explore homes</a><a href="#how-it-works">How it works</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="btn btn-dark header-cta" id="header-call-btn" type="button">Talk to our assistant <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Find a place<br>to <em>call home.</em></h1>
+        <p class="hero-text">Thoughtfully chosen homes, clearer decisions, and a little help whenever you need it.</p>
+        <div class="hero-actions"><a class="btn btn-lime" href="#homes">Explore properties <span>↘</span></a><button class="btn btn-outline" id="hero-call-btn" type="button"><span class="sound-icon">◖))</span> Speak with our AI</button></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>R</span><span>A</span><span>M</span></div><div><strong>A smarter way to find home</strong><small>Search at your pace. Ask questions anytime.</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Modern home surrounded by greenery" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85'">
+        <div class="floating-card"><span class="floating-icon">⌂</span><div><strong>Find your fit</strong><small>Tell us what matters to you.</small></div><span class="arrow-circle">↗</span></div>
+        <div class="image-caption"><span class="caption-line"></span> SPACE TO LIVE. ROOM TO GROW.</div>
+      </div>
+      <div class="hero-bottom"><span>BUILT AROUND YOUR NEEDS</span><span>01 — 03</span></div>
+    </section>
+
+    <section class="search-strip" aria-label="Property search">
+      <div class="search-label"><span class="search-icon">⌕</span><div><strong>Start your search</strong><small>Find a home that feels right</small></div></div>
+      <label>Location<select id="location-filter"><option value="all">Any location</option><option>Whitefield</option><option>Indiranagar</option><option>Sarjapur</option><option>Hebbal</option></select></label>
+      <label>Property type<select id="type-filter"><option value="all">Any type</option><option value="Apartment">Apartment</option><option value="Villa">Villa</option><option value="Plot">Plot</option></select></label>
+      <label>Budget<select id="budget-filter"><option value="all">Any budget</option><option value="under-50">Under ₹50 lakh</option><option value="50-100">₹50 lakh – ₹1 crore</option><option value="over-100">Above ₹1 crore</option></select></label>
+      <button class="btn btn-dark search-btn" id="search-btn" type="button">Search homes <span>→</span></button>
+    </section>
+
+    <section class="section properties-section" id="homes">
+      <div class="section-heading"><div><div class="eyebrow">A FEW PLACES TO BEGIN</div><h2>Homes with <em>possibility.</em></h2></div><p>Explore a sample of homes and use the filters to narrow your search.</p></div>
+      <div class="property-grid" id="property-grid">
+        <article class="property-card" data-location="Whitefield" data-type="Apartment" data-price="82">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Contemporary apartment interior"><span class="property-tag">FEATURED</span><button class="favorite" aria-label="Save property" type="button">♡</button></div>
+          <div class="property-info"><div class="property-meta"><span>WHITEFIELD, BENGALURU</span><span>APARTMENT</span></div><h3>Greenview Residences</h3><div class="property-details"><span>⌂ 2–3 BHK</span><span>▧ 1,250 sq.ft.</span></div><div class="property-footer"><strong>₹82 lakh <small>onwards</small></strong><button class="text-link enquire-btn" data-property="Greenview Residences" type="button">Enquire ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Sarjapur" data-type="Villa" data-price="145">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Modern villa with landscaped garden"><span class="property-tag">SPACIOUS LIVING</span><button class="favorite" aria-label="Save property" type="button">♡</button></div>
+          <div class="property-info"><div class="property-meta"><span>SARJAPUR, BENGALURU</span><span>VILLA</span></div><h3>The Grove Villas</h3><div class="property-details"><span>⌂ 3–4 BHK</span><span>▧ 2,100 sq.ft.</span></div><div class="property-footer"><strong>₹1.45 crore <small>onwards</small></strong><button class="text-link enquire-btn" data-property="The Grove Villas" type="button">Enquire ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Hebbal" data-type="Apartment" data-price="48">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Bright and welcoming apartment living room"><span class="property-tag">CITY CONNECTED</span><button class="favorite" aria-label="Save property" type="button">♡</button></div>
+          <div class="property-info"><div class="property-meta"><span>HEBBAL, BENGALURU</span><span>APARTMENT</span></div><h3>Northside Living</h3><div class="property-details"><span>⌂ 1–2 BHK</span><span>▧ 920 sq.ft.</span></div><div class="property-footer"><strong>₹48 lakh <small>onwards</small></strong><button class="text-link enquire-btn" data-property="Northside Living" type="button">Enquire ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Indiranagar" data-type="Plot" data-price="62">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Green land and open space"><span class="property-tag">MAKE IT YOURS</span><button class="favorite" aria-label="Save property" type="button">♡</button></div>
+          <div class="property-info"><div class="property-meta"><span>INDIRANAGAR, BENGALURU</span><span>PLOT</span></div><h3>Olive Grove Plots</h3><div class="property-details"><span>⌂ Residential plot</span><span>▧ 1,200 sq.ft.</span></div><div class="property-footer"><strong>₹62 lakh <small>onwards</small></strong><button class="text-link enquire-btn" data-property="Olive Grove Plots" type="button">Enquire ↗</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No properties match those filters. Try changing your search.</p>
+      <p class="disclaimer">Property cards are sample listings for website demonstration. Confirm availability, specifications and pricing before making a decision.</p>
+    </section>
+
+    <section class="assistant-band" id="how-it-works">
+      <div class="assistant-symbol"><span>✳</span><i></i><i></i><i></i></div>
+      <div class="assistant-copy"><div class="eyebrow">A LITTLE HELP, RIGHT WHEN YOU NEED IT</div><h2>Questions about a property?<br><em>Just ask.</em></h2><p>Our voice assistant can help you share what you're looking for and guide you through the enquiry process.</p></div>
+      <button class="btn btn-lime assistant-cta" id="band-call-btn" type="button">Start a voice conversation <span>↗</span></button>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-intro"><div class="eyebrow">LET'S FIND YOUR PLACE</div><h2>Tell us what<br>you're <em>looking for.</em></h2><p>Leave your details and our team can follow up about your property enquiry.</p><div class="contact-note"><span>↗</span> Prefer talking? Use the voice assistant button on this page.</div></div>
+      <form name="property-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success.html" class="enquiry-form" id="enquiry-form">
+        <input type="hidden" name="form-name" value="property-enquiry">
+        <p class="hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
+        <div class="form-row"><label for="name">Your name *</label><input id="name" name="name" type="text" placeholder="Enter your full name" required></div>
+        <div class="form-row"><label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+        <div class="form-row"><label for="interest">Interested in *</label><select id="interest" name="interested-in" required><option value="">Choose property type</option><option>Apartment</option><option>Villa</option><option>Plot</option><option>Not sure yet</option></select></div>
+        <div class="form-row"><label for="message">Anything else? <span>(optional)</span></label><textarea id="message" name="message" rows="3" placeholder="Preferred location, budget, move-in timeline…"></textarea></div>
+        <button class="btn btn-dark form-submit" type="submit">Send my enquiry <span>→</span></button>
+        <small class="form-privacy">By submitting, you agree to be contacted about your enquiry.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">E</span><span>estate<span class="brand-light">flow</span></span></a><span>Find your place. Make it yours.</span><span>© <span id="year"></span> Estate Flow</span></footer>
+
+  <!-- OmniDimension voice assistant widget. Keep this button ID and script together. -->
+  <button id="omni-open-widget-btn" class="omni-hidden-trigger" type="button" aria-hidden="true" tabindex="-1">Open Widget</button>
+  <script id="omnidimension-web-widget" async src="https://omnidim.io/web_widget.js?secret_key=beaf74cd0bd7aafcabfeb9d15b970587"></script>
+  <script src="script.js"></script>
+</body>
+</html>
